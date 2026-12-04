@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
 {
@@ -15,11 +16,11 @@ namespace C50_GSat_Basics04
             //AddBonusPages(pages);
 
             //Console.WriteLine(pages);
-            double[] prices = { 25.5, 40.0 };
+            //double[] prices = { 25.5, 40.0 };
 
-            ApplyDiscount(prices);
+            //ApplyDiscount(prices);
 
-            Console.WriteLine(prices[0]);
+            //Console.WriteLine(prices[0]);
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
 
@@ -66,12 +67,19 @@ namespace C50_GSat_Basics04
             #endregion
 
             #region question6
-            static void ApplyDiscount(double[] prices)
-            {
-                prices[0] -= 5;
-            }
+            //static void ApplyDiscount(double[] prices)
+            //{
+            //    prices[0] -= 5;
+            //}
+
+           //Arrays are reference types in C#.
+           //The method receives a copy of the reference to the same array.
+           //Therefore, changes inside the method affect the original array.
+           //prices[0] changes from 25.5 to 20.5.
 
             #endregion
+
+
         }
     }
 }
