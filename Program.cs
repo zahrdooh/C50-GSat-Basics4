@@ -21,6 +21,11 @@ namespace C50_GSat_Basics04
             //ApplyDiscount(prices);
 
             //Console.WriteLine(prices[0]);
+            int pages = 400;
+
+            AddBonusPagesByRef(ref pages);
+
+            Console.WriteLine(pages);
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
 
@@ -72,11 +77,25 @@ namespace C50_GSat_Basics04
             //    prices[0] -= 5;
             //}
 
-           //Arrays are reference types in C#.
-           //The method receives a copy of the reference to the same array.
-           //Therefore, changes inside the method affect the original array.
-           //prices[0] changes from 25.5 to 20.5.
+            //Arrays are reference types in C#.
+            //The method receives a copy of the reference to the same array.
+            //Therefore, changes inside the method affect the original array.
+            //prices[0] changes from 25.5 to 20.5.
 
+            #endregion
+
+            #region question7
+            static void AddBonusPagesByRef(ref int pages)
+            {
+                pages += 50;
+            }
+
+            //Difference between Question 5 and Question 6:
+
+            //Question 5                   Question 6(ref)
+            //Pass by value                Pass by reference
+            //Original value unchanged     Original value changes
+            //Output: 400                  Output: 450
             #endregion
 
 
