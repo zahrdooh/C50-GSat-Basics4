@@ -1,4 +1,6 @@
 ﻿using System.ComponentModel;
+using System.Threading.Channels;
+using System.Xml.Linq;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
@@ -21,11 +23,17 @@ namespace C50_GSat_Basics04
             //ApplyDiscount(prices);
 
             //Console.WriteLine(prices[0]);
-            int pages = 400;
+            //int pages = 400;
 
-            AddBonusPagesByRef(ref pages);
+            //AddBonusPagesByRef(ref pages);
 
-            Console.WriteLine(pages);
+            //Console.WriteLine(pages);
+            double[] prices = { 25.5, 40.0 };
+
+            ReplaceArray(ref prices);
+
+            Console.WriteLine(prices.Length);
+
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
 
@@ -85,10 +93,10 @@ namespace C50_GSat_Basics04
             #endregion
 
             #region question7
-            static void AddBonusPagesByRef(ref int pages)
-            {
-                pages += 50;
-            }
+            //static void AddBonusPagesByRef(ref int pages)
+            //{
+            //    pages += 50;
+            //}
 
             //Difference between Question 5 and Question 6:
 
@@ -96,6 +104,17 @@ namespace C50_GSat_Basics04
             //Pass by value                Pass by reference
             //Original value unchanged     Original value changes
             //Output: 400                  Output: 450
+            #endregion
+
+            #region question8
+            static void ReplaceArray(ref double[] prices)
+            {
+                prices = new double[] { 10.0, 12.5, 15.0 };
+            }
+             //ref double[] prices allows the method to change the original array reference.
+             //new double[] creates a completely new array.
+             //prices now points to the new array instead of the old one.
+             //prices.Length returns 3 because the new array contains 3 elements.
             #endregion
 
 
