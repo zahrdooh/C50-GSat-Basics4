@@ -51,7 +51,8 @@ namespace C50_GSat_Basics04
             //PrintBookInfo("Clean Code");
 
             //PrintBookInfo("Refactoring", 450);
-            PrintBookInfo(pages: 450, title: "Refactoring");
+            //PrintBookInfo(pages: 450, title: "Refactoring");
+            PrintAllTitles("Clean Code", "Refactoring", "The Pragmatic Programmer");
 
 
             #region question1
@@ -177,9 +178,19 @@ namespace C50_GSat_Basics04
             #endregion
 
             #region question10
-            static void PrintBookInfo(string title, int pages = 300)
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine($"Title: {title}, Pages: {pages}");
+            //}
+            #endregion
+
+            #region question11
+            static void PrintAllTitles(params string[] titles)
             {
-                Console.WriteLine($"Title: {title}, Pages: {pages}");
+                foreach (string title in titles)
+                {
+                    Console.WriteLine(title);
+                }
             }
             #endregion
 
