@@ -39,18 +39,20 @@ namespace C50_GSat_Basics04
 
             //Console.WriteLine(found);
             //Console.WriteLine(price);
-            double price;
+            //double price;
 
-            bool found = TryGetPrice("Clean Code", out price);
+            //bool found = TryGetPrice("Clean Code", out price);
 
-            if (found)
-            {
-                Console.WriteLine("Price: " + price);
-            }
+            //if (found)
+            //{
+            //    Console.WriteLine("Price: " + price);
+            //}
 
-            PrintBookInfo("Clean Code");
+            //PrintBookInfo("Clean Code");
 
-            PrintBookInfo("Refactoring", 450);
+            //PrintBookInfo("Refactoring", 450);
+            PrintBookInfo(pages: 450, title: "Refactoring");
+
 
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
@@ -154,25 +156,33 @@ namespace C50_GSat_Basics04
 
             #region question9all
 
-            static bool TryGetPrice(string title, out double price)
-            {
-                if (title == "Clean Code")
-                {
-                    price = 25.5;
-                    return true;
-                }
-                else
-                {
-                    price = 0;
-                    return false;
-                }
-            }
+            //static bool TryGetPrice(string title, out double price)
+            //{
+            //    if (title == "Clean Code")
+            //    {
+            //        price = 25.5;
+            //        return true;
+            //    }
+            //    else
+            //    {
+            //        price = 0;
+            //        return false;
+            //    }
+            //}
 
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine("Title: " + title + ", Pages: " + pages);
+            //}
+            #endregion
+
+            #region question10
             static void PrintBookInfo(string title, int pages = 300)
             {
-                Console.WriteLine("Title: " + title + ", Pages: " + pages);
+                Console.WriteLine($"Title: {title}, Pages: {pages}");
             }
             #endregion
+
 
         }
     }
