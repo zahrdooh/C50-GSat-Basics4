@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            PrintWelcomeMessage();
+            //PrintWelcomeMessage();
+
+            PrintBookTitle("Clean Code");
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
 
@@ -22,11 +24,18 @@
             #endregion
 
             #region question3
-            static void PrintWelcomeMessage()
-            {
-                Console.WriteLine("Welcome to the Library!");
-            }
+            //static void PrintWelcomeMessage()
+            //{
+            //    Console.WriteLine("Welcome to the Library!");
+            //}
             #endregion
         }
+        #region question4
+        static void PrintBookTitle(string title)
+        {
+            Console.WriteLine("Book title: " + title);
+        }
+
+        #endregion
     }
 }
