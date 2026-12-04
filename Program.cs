@@ -33,12 +33,24 @@ namespace C50_GSat_Basics04
             //ReplaceArray(ref prices);
 
             //Console.WriteLine(prices.Length);
+            //double price;
+
+            //bool found = TryGetPrice("Clean Code", out price);
+
+            //Console.WriteLine(found);
+            //Console.WriteLine(price);
             double price;
 
             bool found = TryGetPrice("Clean Code", out price);
 
-            Console.WriteLine(found);
-            Console.WriteLine(price);
+            if (found)
+            {
+                Console.WriteLine("Price: " + price);
+            }
+
+            PrintBookInfo("Clean Code");
+
+            PrintBookInfo("Refactoring", 450);
 
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
@@ -124,6 +136,24 @@ namespace C50_GSat_Basics04
             #endregion
 
             #region question9
+            //static bool TryGetPrice(string title, out double price)
+            //{
+            //    if (title == "Clean Code")
+            //    {
+            //        price = 25.5;
+            //        return true;
+            //    }
+            //    else
+            //    {
+            //        price = 0;
+            //        return false;
+            //    }
+            //}
+
+            #endregion
+
+            #region question9all
+
             static bool TryGetPrice(string title, out double price)
             {
                 if (title == "Clean Code")
@@ -138,6 +168,10 @@ namespace C50_GSat_Basics04
                 }
             }
 
+            static void PrintBookInfo(string title, int pages = 300)
+            {
+                Console.WriteLine("Title: " + title + ", Pages: " + pages);
+            }
             #endregion
 
         }
