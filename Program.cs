@@ -10,11 +10,16 @@ namespace C50_GSat_Basics04
 
             //PrintBookTitle("Clean Code");
 
-            int pages = 400;
+            //int pages = 400;
 
-            AddBonusPages(pages);
+            //AddBonusPages(pages);
 
-            Console.WriteLine(pages);
+            //Console.WriteLine(pages);
+            double[] prices = { 25.5, 40.0 };
+
+            ApplyDiscount(prices);
+
+            Console.WriteLine(prices[0]);
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
 
@@ -37,27 +42,36 @@ namespace C50_GSat_Basics04
             //    Console.WriteLine("Welcome to the Library!");
             //}
             #endregion
-        }
-            #region question4
-        //static void PrintBookTitle(string title)
-        //{
-        //    Console.WriteLine("Book title: " + title);
-        //}
 
-        #endregion
+            #region question4
+            //static void PrintBookTitle(string title)
+            //{
+            //    Console.WriteLine("Book title: " + title);
+            //}
+
+            #endregion
 
             #region question5
-        static void AddBonusPages(int pages)
-        {
-            pages += 50;
-            
+            //static void AddBonusPages(int pages)
+            //{
+            //    pages += 50;
+
+            //}
+            //  In C#, int is a value type, so it is passed by value.
+            //pages in Main() contains 400.
+            // When calling AddBonusPages(pages), a copy of the value is passed to the method.
+            // Inside the method, the copy becomes 450.
+            //The original variable in Main() remains 400.
+            // The original variable does not change because the method receives a copy, not the original variable.
+            #endregion
+
+            #region question6
+            static void ApplyDiscount(double[] prices)
+            {
+                prices[0] -= 5;
+            }
+
+            #endregion
         }
-           //  In C#, int is a value type, so it is passed by value.
-          //pages in Main() contains 400.
-         // When calling AddBonusPages(pages), a copy of the value is passed to the method.
-        // Inside the method, the copy becomes 450.
-       //The original variable in Main() remains 400.
-      // The original variable does not change because the method receives a copy, not the original variable.
-        #endregion
     }
 }
