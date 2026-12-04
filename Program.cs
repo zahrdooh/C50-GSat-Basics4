@@ -28,11 +28,17 @@ namespace C50_GSat_Basics04
             //AddBonusPagesByRef(ref pages);
 
             //Console.WriteLine(pages);
-            double[] prices = { 25.5, 40.0 };
+            //double[] prices = { 25.5, 40.0 };
 
-            ReplaceArray(ref prices);
+            //ReplaceArray(ref prices);
 
-            Console.WriteLine(prices.Length);
+            //Console.WriteLine(prices.Length);
+            double price;
+
+            bool found = TryGetPrice("Clean Code", out price);
+
+            Console.WriteLine(found);
+            Console.WriteLine(price);
 
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
@@ -107,16 +113,32 @@ namespace C50_GSat_Basics04
             #endregion
 
             #region question8
-            static void ReplaceArray(ref double[] prices)
-            {
-                prices = new double[] { 10.0, 12.5, 15.0 };
-            }
-             //ref double[] prices allows the method to change the original array reference.
-             //new double[] creates a completely new array.
-             //prices now points to the new array instead of the old one.
-             //prices.Length returns 3 because the new array contains 3 elements.
+            //static void ReplaceArray(ref double[] prices)
+            //{
+            //    prices = new double[] { 10.0, 12.5, 15.0 };
+            //}
+            // //ref double[] prices allows the method to change the original array reference.
+            // //new double[] creates a completely new array.
+            // //prices now points to the new array instead of the old one.
+            // //prices.Length returns 3 because the new array contains 3 elements.
             #endregion
 
+            #region question9
+            static bool TryGetPrice(string title, out double price)
+            {
+                if (title == "Clean Code")
+                {
+                    price = 25.5;
+                    return true;
+                }
+                else
+                {
+                    price = 0;
+                    return false;
+                }
+            }
+
+            #endregion
 
         }
     }
