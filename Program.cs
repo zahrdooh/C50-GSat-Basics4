@@ -1,4 +1,6 @@
-﻿namespace C50_GSat_Basics04
+﻿using System.ComponentModel;
+
+namespace C50_GSat_Basics04
 {
     internal class Program
     {
@@ -6,7 +8,13 @@
         {
             //PrintWelcomeMessage();
 
-            PrintBookTitle("Clean Code");
+            //PrintBookTitle("Clean Code");
+
+            int pages = 400;
+
+            AddBonusPages(pages);
+
+            Console.WriteLine(pages);
             #region question1
             //double[] prices = { 25.5, 40.0, 33.75 };
 
@@ -30,12 +38,26 @@
             //}
             #endregion
         }
-        #region question4
-        static void PrintBookTitle(string title)
-        {
-            Console.WriteLine("Book title: " + title);
-        }
+            #region question4
+        //static void PrintBookTitle(string title)
+        //{
+        //    Console.WriteLine("Book title: " + title);
+        //}
 
+        #endregion
+
+            #region question5
+        static void AddBonusPages(int pages)
+        {
+            pages += 50;
+            
+        }
+           //  In C#, int is a value type, so it is passed by value.
+          //pages in Main() contains 400.
+         // When calling AddBonusPages(pages), a copy of the value is passed to the method.
+        // Inside the method, the copy becomes 450.
+       //The original variable in Main() remains 400.
+      // The original variable does not change because the method receives a copy, not the original variable.
         #endregion
     }
 }
